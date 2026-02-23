@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Plexo Sandbox Fixture</title>
+  </head>
+
+  <body>
+    <h1>Sandbox Test Fixture</h1>
+    <script type="module">
+      import { Sandbox } from '../src/sandbox.ts';
+      // Expose Sandbox to the window so Playwright can use it in page.evaluate
+      window.Sandbox = Sandbox;
+      window.__PL_READY = true;
+    </script>
+  </body>
+</html>

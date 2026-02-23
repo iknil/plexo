@@ -1,0 +1,19 @@
+{
+  "name": "@plexo/sandbox",
+  "version": "1.0.0",
+  "description": "Iframe based sandbox for Plexo",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "lint": "eslint src/",
+    "test": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.58.2",
+    "@types/node": "^25.3.0",
+    "typescript": "^5.0.0",
+    "vite": "^7.3.1"
+  }
+}
